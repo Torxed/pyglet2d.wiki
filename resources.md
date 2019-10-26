@@ -1,7 +1,7 @@
 `resources` is a collection of helper functions to ease the import and export of objects.<br>
 Below follows a list of useful functions.
 
-`resources.image_from_url`
+`resources.image_from_url(url, *args, **kwargs)`
 -----
 
 This function can convert any web resource (image) into a `pyglet` supported image format.<br>
