@@ -2,7 +2,7 @@
 Below follows a list of useful functions.
 
 `resources.image_from_url`
-========
+-----
 
 This function can convert any web resource (image) into a `pyglet` supported image format.<br>
 The returned object is a [genericSprite](https://github.com/Torxed/pyglet2d/wiki/genericSprite).<br>
