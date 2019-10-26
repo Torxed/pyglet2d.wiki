@@ -16,4 +16,4 @@ Below are helper functions:
  * <strike>[collision]()</strike>
  * <strike>[gfx]() - Helper functions for graphical applications</strike>
  * [resources](https://github.com/Torxed/pyglet2d/wiki/resources) - Helper functions for resource management'
-   * [resources.image_from_url](https://github.com/Torxed/pyglet2d/wiki/resources#resourcesimage_from_urlurl-args-kwargs) - Creates `Sprite()` from a web based image resource
+   * [resources.image_from_url](https://github.com/Torxed/pyglet2d/wiki/resources#resourcesimage_from_urlurl-args-kwargs) - Creates `Sprite()` from a `HTTP`/`HTTPS` image resource
