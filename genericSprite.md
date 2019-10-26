@@ -1,7 +1,7 @@
 `genericSprite` is a abstraction class of [pyglet.sprite.Sprite](https://pyglet.readthedocs.io/en/stable/modules/sprite.html) that adds additional functionality on top. All iriginal functionality is still there, just some helpers along the way.
 
 genericSprite(texture=None, parent=None, moveable=True, *args, **kwargs)
-====
+----
  * texture - Anything supported by [ImageObject](https://github.com/Torxed/pyglet2d/wiki/ImageObject) will work.
  * parent - Not used as of now
  * moveable - Currently not in use
