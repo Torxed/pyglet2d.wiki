@@ -1,4 +1,4 @@
-`ImageObject` is a wrapper for helper functions related to image data.<br>
+`ImageObject` is a soft wrap around `pyglet.image.load` but acts as a a wrapper for helper functions related to image data.<br>
 The first parameter passed to `ImageObject` can be of varying types,<br>
 the common thing is that they all get converted into a `pyglet.texture/resource`.
 
@@ -17,7 +17,8 @@ One example would be:
 ```python
 with urllib.request.urlopen(url) as response:
 	data = response.read()
-sprite = genericSprite( ImageObject(io.BytesIO(data), path=url), *args, **kwargs )
+image = ImageObject(io.BytesIO(data), path=url)
+sprite = genericSprite( image, *args, **kwargs )
 ```
 
 This would transform the bytes-stream from a web-request, into a image object that can be used and passed as a texture to `genericSprite()` which is a soft extension of `pyglet.sprite.Sprite`.
