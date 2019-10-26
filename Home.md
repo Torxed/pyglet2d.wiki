@@ -15,4 +15,5 @@ Below are helper functions:
  * <strike>[animation]()</strike>
  * <strike>[collision]()</strike>
  * <strike>[gfx]() - Helper functions for graphical applications</strike>
- * [resources](https://github.com/Torxed/pyglet2d/wiki/resources) - Helper functions for resource management
+ * [resources](https://github.com/Torxed/pyglet2d/wiki/resources) - Helper functions for resource management'
+ * * [resources.image_from_url](https://github.com/Torxed/pyglet2d/wiki/resources#resourcesimage_from_urlurl-args-kwargs)
