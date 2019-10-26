@@ -2,7 +2,7 @@
 The first parameter passed to `ImageObject` can be of varying types,<br>
 the common thing is that they all get converted into a `pyglet.texture/resource`.
 
-All objects are converted as follows: `<object> -> `pyglet.image.resource`
+All objects are converted as follows: `<object>` <kbd>-></kbd> `pyglet.image.resource`
 
 Below follow a few types that `ImageObject` supports:
 
