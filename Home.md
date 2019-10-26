@@ -5,7 +5,7 @@ Documentation below *(Some to be documented)*
 
 2d objects:
 
- * <strike>[genericSprite]()</strike>
+ * [genericSprite](https://github.com/Torxed/pyglet2d/wiki/genericSprite)
  * <strike>[genericShape]()</strike>
  * [ImageObject](https://github.com/Torxed/pyglet2d/wiki/ImageObject)
  * <strike>[tiles]()</strike>
