@@ -12,7 +12,7 @@ Documentation below *(Some to be documented)*
 
 Below are helper functions:
 
- * [animation]()
- * [collision]()
- * [gfx]() - Helper functions for graphical applications
- * [resources]() - Helper functions for resource management
+ * <strike>[animation]()</strike>
+ * <strike>[collision]()</strike>
+ * <strike>[gfx]() - Helper functions for graphical applications</strike>
+ * [resources](https://github.com/Torxed/pyglet2d/wiki/resources) - Helper functions for resource management
